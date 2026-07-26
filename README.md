@@ -6,26 +6,32 @@
 
 </div>
 
-
-
-
-<h3 align="center">Crafting Code: A BTech's Odyssey through Computer Science, Full Stack Development, and Java Expertise</h3>
-
-<p align="center">
+<!-- <p align="center">
 <animated-image data-catalyst="" style="width: 500px;"><a target="_blank" rel="noopener noreferrer" href="https://user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzU1NTMyMTIsIm5iZiI6MTczNTU1MjkxMiwicGF0aCI6Ii83NDAzODE5MC8yNDIzOTA1MjQtMGM3ZWI2ZWQtNjYzYi00Y2U0LWJmYmQtMTgyMzlhMzhiYTFiLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjMwVDEwMDE1MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTJiMzA2YjMzNzE3NTZhNGRlNTk3ZTM4YThmMGNiYjJmMjJiYzllNGJkMmM4MTBmMGY5MTk0ZGNjNDVmM2NlYzkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.IiNG2t7tuv5awGZQcqoLvAnL6oMepd0z2nu5dC_rDVc" data-target="animated-image.originalLink"><img src="https://user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzU1NTMyMTIsIm5iZiI6MTczNTU1MjkxMiwicGF0aCI6Ii83NDAzODE5MC8yNDIzOTA1MjQtMGM3ZWI2ZWQtNjYzYi00Y2U0LWJmYmQtMTgyMzlhMzhiYTFiLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjMwVDEwMDE1MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTJiMzA2YjMzNzE3NTZhNGRlNTk3ZTM4YThmMGNiYjJmMjJiYzllNGJkMmM4MTBmMGY5MTk0ZGNjNDVmM2NlYzkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.IiNG2t7tuv5awGZQcqoLvAnL6oMepd0z2nu5dC_rDVc" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage"></a>
       <span class="AnimatedImagePlayer" data-target="animated-image.player" hidden="">
         <a data-target="animated-image.replacedLink" class="AnimatedImagePlayer-images" href="https://private-user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzU1NTMyMTIsIm5iZiI6MTczNTU1MjkxMiwicGF0aCI6Ii83NDAzODE5MC8yNDIzOTA1MjQtMGM3ZWI2ZWQtNjYzYi00Y2U0LWJmYmQtMTgyMzlhMzhiYTFiLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjMwVDEwMDE1MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTJiMzA2YjMzNzE3NTZhNGRlNTk3ZTM4YThmMGNiYjJmMjJiYzllNGJkMmM4MTBmMGY5MTk0ZGNjNDVmM2NlYzkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.IiNG2t7tuv5awGZQcqoLvAnL6oMepd0z2nu5dC_rDVc" target="_blank">
-</p>
+</p> -->
 
-<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">💫 About Me:</h2><a id="user-content--about-me" class="anchor" aria-label="Permalink: 💫 About Me:" href="#-about-me"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">💫 About Me:</h2><a id="user-content--about-me" class="anchor" aria-label="Permalink: 💫 About Me:" href="#-about-me"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2`.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 
-- 🔄 Currently working on: [Github - AI Assitant](https://github.com/somilsinghadhikari/GITHUB_CODEBASE_AI_ASSISTENT)
+<img align="right" alt="Coding" width="400"
+     src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif">
+
+- 🔄 Currently working on: [Github - AI Assistant](https://github.com/somilsinghadhikari/GITHUB_CODEBASE_AI_ASSISTENT)
+
 - 📚 Learning: **Java, AI, RAG, MERN, Next.js**
+
 - 🔎 Open to collaborating on: [My Portfolio](https://somilsinghadhikari.vercel.app/)
+
 - 🔧 All Projects: [Visit Here](https://somilsinghadhikari.netlify.app/)
+
 - 💬 Ask me about: **New Tech and Technologies**
+
 - 📧 Reach me: **somilsinghadhikari@gmail.com**
+
 - 🔐 Fun Fact: **Haha, you find me funny as hell? Well, then, hit me with another one!**
+
+<br clear="both">
 
 ## 🌐 Socials
 
